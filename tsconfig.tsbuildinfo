@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/scene/ambiente1architecture.tsx","./src/components/scene/ambiente1photo25d.tsx","./src/components/scene/divanoraffa3d.tsx","./src/components/scene/editableobjects.tsx","./src/components/scene/scenecanvas.tsx","./src/components/ui/editorui.tsx","./src/types/scene.ts","./src/utils/textures.ts"],"version":"5.9.3"}
